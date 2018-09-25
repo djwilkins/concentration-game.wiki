@@ -1,4 +1,4 @@
-# Memory Game (Concentration)
+# Memory Game ("Concentration")
 #### BACKGROUND
 * This is my version of "the Memory Game" project which I coded up for the Udacity Front-End Web Developer Nanodegree.
 * While the basic look and feel of the app components were provided, I took the initial static "deck of cards" and turned it into a fully functioning game with vanilla Javascript.
